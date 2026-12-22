@@ -2,6 +2,10 @@ html,body.reveal-viewport,.site-header,.story-footer,.reveal,.reveal .slides>sec
 .reveal .direct-copy .copy h2{font-size:56px;line-height:1.08}
 .chapter-title-content{height:100%;display:flex;align-items:center;justify-content:center;text-align:center}
 .reveal .chapter-divider h2{font-size:88px;line-height:1.12;max-width:1100px;text-wrap:balance}
+.stock-preparation-clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.stock-preparation-clips figure{min-width:0}
+.stock-preparation-clips video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:var(--dark);border-radius:8px}
+.reveal .stock-preparation-clips figcaption{font-size:15px;line-height:1.4}
 .reveal #a-shared-language .face-comparison img{height:350px}
 .footer-location{max-width:370px;gap:16px}
 .footer-track button[data-chapter-start=true]:not(:first-child){margin-left:9px}
@@ -26,6 +30,8 @@ html,body.reveal-viewport,.site-header,.story-footer,.reveal,.reveal .slides>sec
 .conclusion .primary-action{font-size:18px;padding:12px 20px}
 .reveal .conclusion .fine{font-size:15px;margin-top:22px;max-width:1100px}
 @media(max-width:800px){
+ .stock-preparation-clips{gap:12px}
+ .reveal .stock-preparation-clips figcaption{font-size:12px}
  .reveal .chapter-divider h2{font-size:46px;line-height:1.15;overflow-wrap:break-word}
  .reveal .direct-copy .copy h2{font-size:36px}
  .reveal #a-shared-language .face-comparison img{height:250px}

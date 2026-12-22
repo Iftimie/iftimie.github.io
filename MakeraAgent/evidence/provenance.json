@@ -456,6 +456,12 @@
       "source_run": "2026-12-12T07-17-52-523Z-ec2-734fd164ecf84b6a9c141efb868eb249"
     },
     {
+      "file": "assets/images/stock-preparation-detail-poster.jpg",
+      "sha256": "d9a42234289b759d3f1537e85283695265ebc0e4d8287ae5dbacdd5a20f98c17",
+      "bytes": 33350,
+      "description": "Frame at one second of the corresponding machining clip."
+    },
+    {
       "file": "assets/images/stock-diff-preview.png",
       "sha256": "d6037b4367c1f18a3ecbbb9794ee0c62a5f6b8c9c99886129995d185a0175386",
       "description": "Static display-sampled preview of retained native diff payload: stock XY columns sampled every fourth cell, actual cutter mesh at 1 mm sample 3332, recorded removal-map points. Full linked viewer retains original captured grid.",

@@ -69,7 +69,7 @@
  .reveal .cut-sequence-slide .slide-heading h2{font-size:36px}
  .reveal .cut-sequence-slide .slide-heading>p:last-child{font-size:18px}
  .cut-sequence-window{height:245px}
- .reveal .cut-sequence-window img{width:235%;transform:translate(-25%,-8%)}
+ .reveal .cut-sequence-window img{width:144%;transform:translate(-14%,-8%)}
  .cut-sequence-controls{padding:12px 9px;gap:6px;flex-wrap:wrap}
  .cut-sequence-controls>button{width:29px;height:29px}
  #cut-sequence-steps{gap:6px}

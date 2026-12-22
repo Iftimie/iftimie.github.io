@@ -17,6 +17,9 @@ async function main() {
   bindNavigation();
   buildContents();
   bindImageViewer();
+  bindInlineDemos();
+  bindCutSequence();
+  bindMediaDialog();
   await deck.initialize();
   deck.on('slidechanged', event => updateSlide(event.currentSlide, event.previousSlide));
   updateSlide(deck.getCurrentSlide());
@@ -88,8 +91,90 @@ function openImage(element) {
   $('image-dialog').showModal();
 }
 
+function bindInlineDemos() {
+  const dialog = $('demo-dialog');
+  let expanded;
+  dialog.addEventListener('close', () => {
+    if (!expanded) return;
+    expanded.marker.replaceWith(expanded.container);
+    expanded = null;
+  });
+  for (const container of document.querySelectorAll('.inline-demo')) {
+    const frame = container.querySelector('iframe');
+    frame.addEventListener('load', () => {
+      if (frame.getAttribute('src') === frame.dataset.inlineSrc) {
+        container.classList.add('is-loaded');
+        container.dataset.demoLoaded = 'true';
+      }
+    });
+    container.querySelector('[data-expand-demo]').addEventListener('click', () => {
+      if (dialog.open) { dialog.close(); return; }
+      const marker = document.createComment('Inline viewer position');
+      container.before(marker);
+      expanded = {container, marker};
+      $('expanded-demo').append(container);
+      $('demo-title').textContent = frame.title;
+      dialog.showModal();
+    });
+  }
+}
+
+function bindCutSequence() {
+  const selections = [
+    {index:427, volume:1.04177, caption:'Approaching the local peak.'},
+    {index:437, volume:3.009043, caption:'The cutter has moved deeper; removal is increasing.'},
+    {index:440, volume:6.217915, caption:'A larger amount removed over the same 1 mm of travel.'},
+    {index:463, volume:2.656552, caption:'Farther along the curve, the amount changes again.'},
+    {index:486, volume:4.297378, caption:'Another local increase farther along the path.'}
+  ];
+  let selected = 0;
+  selections.forEach((selection, index) => {
+    const button = document.createElement('button');
+    button.textContent = String(index + 1);
+    button.setAttribute('aria-label', `Show cutter selection ${selection.index}`);
+    button.setAttribute('aria-current', String(index === selected));
+    button.addEventListener('click', () => show(index));
+    $('cut-sequence-steps').append(button);
+  });
+  $('previous-cut').disabled = true;
+  $('previous-cut').addEventListener('click', () => show(Math.max(0, selected - 1)));
+  $('next-cut').addEventListener('click', () => show(Math.min(selections.length - 1, selected + 1)));
+
+  function show(index) {
+    selected = index;
+    const selection = selections[index], image = $('cut-sequence-image');
+    image.src = `assets/images/cut-entry-${selection.index}.png`;
+    image.removeAttribute('data-src');
+    image.alt = `Recorded cutter selection ${selection.index}. ${selection.caption}`;
+    image.setAttribute('aria-label', `Enlarge image: ${image.alt}`);
+    image.dataset.caption = `Selection ${selection.index} · ${selection.volume.toFixed(2)} mm³ removed over 1 mm of travel. ${selection.caption}`;
+    $('cut-volume').textContent = `${selection.volume.toFixed(2)} mm³`;
+    $('cut-selection-caption').textContent = `Selection ${selection.index} · ${selection.caption}`;
+    $('cut-open-viewer').href = `demos/removal/stock-diff.html#basis=1&index=${selection.index}`;
+    $('previous-cut').disabled = selected === 0;
+    $('next-cut').disabled = selected === selections.length - 1;
+    Array.from($('cut-sequence-steps').children).forEach((button, position) => button.setAttribute('aria-current', String(position === selected)));
+  }
+}
+
+function bindMediaDialog() {
+  const dialog = $('media-dialog'), video = $('dialog-video');
+  document.querySelectorAll('[data-open-media]').forEach(button => button.addEventListener('click', () => {
+    $('media-title').textContent = button.dataset.mediaTitle;
+    video.poster = button.dataset.mediaPoster;
+    video.src = button.dataset.openMedia;
+    dialog.showModal();
+  }));
+  dialog.addEventListener('close', () => { video.pause(); video.removeAttribute('src'); video.load(); });
+}
+
 function updateSlide(current, previous) {
   previous?.querySelectorAll('video').forEach(video => video.pause());
+  previous?.querySelectorAll('iframe[data-inline-src]').forEach(frame => {
+    frame.removeAttribute('src');
+    frame.closest('.inline-demo').classList.remove('is-loaded');
+    frame.closest('.inline-demo').dataset.demoLoaded = 'false';
+  });
   if (previous) previous.scrollTop = 0;
   const index = slides.indexOf(current);
   document.body.dataset.tone = current.classList.contains('dark') ? 'dark' : 'light';
@@ -103,16 +188,17 @@ function updateSlide(current, previous) {
   current.querySelectorAll('source[data-src]').forEach(source => {
     source.src = source.dataset.src; source.removeAttribute('data-src'); source.parentElement.load();
   });
+  current.querySelectorAll('iframe[data-inline-src]').forEach(frame => {
+    if (!frame.getAttribute('src')) frame.src = frame.dataset.inlineSrc;
+  });
   document.title = `${current.dataset.title} · MakeraAgent`;
   document.documentElement.dataset.currentSlide = current.id;
 }
 
 async function loadBenchmark() {
-  const response = await fetch('evidence/benchmark-data.json');
-  if (!response.ok) throw Error(`Benchmark data: ${response.status}`);
-  const data = await response.json();
+  const data = window.MAKERA_BENCHMARK_DATA;
+  if (!data) throw Error('The bundled benchmark data did not load.');
   renderCaseWall(data.campaigns.strategies.rows);
-  renderFirstBenchmark(data.campaigns.first.rows);
   renderStrategies(data.strategies);
 }
 
@@ -122,15 +208,6 @@ function renderCaseWall(rows) {
     const number = document.createElement('span'); number.className = 'case-number'; number.textContent = name.split('-')[0];
     const label = document.createElement('span'); label.textContent = name.replace(/^\d+-/, '').replaceAll('-', ' ');
     item.append(number, label); $('case-wall').append(item);
-  }
-}
-
-function renderFirstBenchmark(rows) {
-  for (const row of rows.slice(0, 6)) {
-    const item = document.createElement('div'); item.className = 'trial-preview';
-    const name = document.createElement('strong'); name.textContent = row.case.replace(/^\d+-/, '').replaceAll('-', ' ');
-    const detail = document.createElement('span'); detail.textContent = `${row.operations ?? '—'} ops · ${row.status?.replaceAll('_', ' ') ?? 'unrecorded'}`;
-    item.append(name, detail); $('first-benchmark-preview').append(item);
   }
 }
 
@@ -148,7 +225,7 @@ function renderStrategies(strategies) {
     row.append(header, track); root.append(row);
   }
   const note = document.createElement('p'); note.className = 'fine';
-  note.textContent = '10 December campaign. Each strategy has 28 trials; 24–26 have stock measurements. These medians summarize the measured cases, not quality approvals or a controlled physical machining test.';
+  note.textContent = '10 December experiments. Each strategy has 28 trials; 24–26 have stock measurements. These medians summarize the measured cases, not quality approvals or a controlled physical machining test.';
   root.append(note);
 }
 

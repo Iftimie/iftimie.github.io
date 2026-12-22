@@ -207,9 +207,10 @@
       "file": "demos/stock-accuracy.html",
       "source": "overlay.html",
       "source_sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
-      "sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
+      "sha256": "afe7c306be8a331a43beddac3cecd4a068cd4e1214070a75c41ad749ed2f25da",
       "bytes": 10443323,
-      "description": "Recorded interactive CAD/stock accuracy comparison"
+      "description": "Recorded interactive CAD/stock accuracy comparison",
+      "presentation_adaptation": "Added a compact presentation embed mode; comparison data unchanged."
     },
     {
       "file": "demos/agent-walkthrough.html",
@@ -231,9 +232,10 @@
       "file": "demos/m-guide-v2.html",
       "source": "guide.html",
       "source_sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
-      "sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
+      "sha256": "86420442ecf92354290ac69338fcabb88903082d773a1925d2658b763bdcf0c6",
       "bytes": 44583938,
-      "description": "Earlier M setup-guide revision"
+      "description": "Earlier M setup-guide revision",
+      "presentation_adaptation": "Added a compact presentation embed mode; guide steps and data unchanged."
     },
     {
       "file": "demos/m-guide-v3.html",
@@ -247,9 +249,10 @@
       "file": "demos/removal/index.html",
       "source": "index.html",
       "source_sha256": "e5c324fbf1906f9ab0c9dc93951a3f18f3a8360f6ff7e55efdaa0f5c13fe16cb",
-      "sha256": "e5c324fbf1906f9ab0c9dc93951a3f18f3a8360f6ff7e55efdaa0f5c13fe16cb",
+      "sha256": "f069c976b29994bb575add4c2934292858ca5d97714f9554f65e70955cbc7b9f",
       "bytes": 17670558,
-      "description": "Corrected first-six-operation removal explorer, starting from completed Top stock"
+      "description": "Corrected first-six-operation removal explorer, starting from completed Top stock",
+      "presentation_adaptation": "Moved the interactive workspace ahead of overview text; captured arrays and computed metrics unchanged."
     },
     {
       "file": "demos/removal/stock-diff.html",
@@ -329,6 +332,41 @@
       "source": "https://registry.npmjs.org/reveal.js/-/reveal.js-5.2.1.tgz",
       "sha256": "34014800f4126ac2525e224166f099f26628612e95c41f76d70841b63138c989",
       "description": "reveal.js 5.2.1, MIT; pinned npm package integrity verified"
+    },
+    {
+      "file": "assets/images/cut-entry-427.png",
+      "sha256": "7e6f28f5f915e5c10bda4bc045f03954f6dc8edeeeb19690581a5d81150ec3bb",
+      "description": "User-supplied captured cutter selection 427, 1 mm basis"
+    },
+    {
+      "file": "assets/images/cut-entry-437.png",
+      "sha256": "24beaace686def6d584cc8ef9048e44692f54ead7e63db542c495c878137fd0e",
+      "description": "User-supplied captured cutter selection 437, 1 mm basis"
+    },
+    {
+      "file": "assets/images/cut-entry-440.png",
+      "sha256": "5848936a6038f34a2a2182e481c76675a55609a267c04efbdde3d57001af4f51",
+      "description": "User-supplied captured cutter selection 440, 1 mm basis"
+    },
+    {
+      "file": "assets/images/cut-entry-463.png",
+      "sha256": "44253c2034db5fc468810ee49eb2495b0397f857e6e7eb57a996fa710feadebe",
+      "description": "User-supplied captured cutter selection 463, 1 mm basis"
+    },
+    {
+      "file": "assets/images/cut-entry-486.png",
+      "sha256": "51a372aa6cc2fd701dcb7d7ca0a850beef2a6dc9b734c615b690dc48b3139b98",
+      "description": "User-supplied captured cutter selection 486, 1 mm basis"
+    },
+    {
+      "file": "assets/video/related-cut.mp4",
+      "sha256": "5f63615e9536f52bdd43c29fed7622bc88364d5f68d1b8f486a0defc6586f791",
+      "description": "User-selected related cutting footage; not the unrecorded noisy ball-nose pass"
+    },
+    {
+      "file": "assets/images/related-cut-poster.jpg",
+      "sha256": "af426b02c0c4d0971ffbf9bc6327eae09ad61ecae8887ffb1b644edf722cf35f",
+      "description": "Frame at 0.5 seconds of the related cutting clip"
     },
     {
       "file": "assets/images/stock-diff-preview.png",

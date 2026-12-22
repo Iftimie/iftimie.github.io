@@ -4,9 +4,8 @@ const $ = id => document.getElementById(id);
 let data, campaign = 'strategies', filtered = [];
 
 async function main() {
-  const response = await fetch('benchmark-data.json');
-  if (!response.ok) throw Error(`Outcome data could not load (${response.status})`);
-  data = await response.json();
+  data = window.MAKERA_BENCHMARK_DATA;
+  if (!data) throw Error('The bundled outcome data did not load.');
   document.querySelectorAll('[data-campaign]').forEach(button => button.addEventListener('click', () => selectCampaign(button.dataset.campaign)));
   for (const id of ['case-filter', 'strategy-filter', 'review-filter', 'sort']) $(id).addEventListener('change', renderRows);
   $('download-csv').addEventListener('click', downloadCSV);
@@ -35,7 +34,7 @@ function fillOptions(id, values, placeholder) {
 
 function renderSummary(rows) {
   const root = $('campaign-summary'); root.replaceChildren();
-  const title = document.createElement('h2'); title.textContent = campaign === 'first' ? 'The first campaign' : 'Five strategies, the same parts'; root.append(title);
+  const title = document.createElement('h2'); title.textContent = campaign === 'first' ? 'The initial training dataset' : 'Five experiments, the same training parts'; root.append(title);
   const facts = document.createElement('div'); facts.className = 'summary-facts';
   for (const [value, label] of [[rows.length, 'recorded trials'], [new Set(rows.map(row => row.case)).size, 'distinct parts'], [rows.filter(row => row.stock_iou_pct !== null).length, 'stock-overlap measurements']]) {
     const item = document.createElement('div'), number = document.createElement('strong'), caption = document.createElement('span');
@@ -56,7 +55,7 @@ function renderRows() {
   const body = $('results-body'); body.replaceChildren();
   for (const row of filtered) {
     const tr = document.createElement('tr');
-    const values = [row.case.replaceAll('-', ' '), row.strategy_id ? `S${row.strategy_id} · ${row.strategy_name}` : 'Original campaign',
+    const values = [row.case.replaceAll('-', ' '), row.strategy_id ? `S${row.strategy_id} · ${row.strategy_name}` : 'Initial dataset',
       numeric(row.seconds === null ? null : row.seconds / 60, 1), numeric(row.operations, 0), numeric(row.length_mm === null ? null : row.length_mm / 1000, 2),
       numeric(row.reference_length_mm === null ? null : row.reference_length_mm / 1000, 2), numeric(row.length_vs_reference, 2, '×'), numeric(row.stock_iou_pct, 2),
       numeric(row.stock_excess_mm3, 1), numeric(row.stock_overcut_mm3, 1), (row.review || 'unrecorded').replaceAll('_', ' '), (row.status || 'unrecorded').replaceAll('_', ' ')];

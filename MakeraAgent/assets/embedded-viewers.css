@@ -1,0 +1,42 @@
+/* Compact display modes used only inside the portfolio's slide viewers. */
+html[data-portfolio-embed] body{overflow:auto}
+html[data-portfolio-embed] main{padding:8px;max-width:none}
+html[data-portfolio-embed] main>header{display:none}
+html[data-portfolio-embed=accuracy] main{height:100vh;display:flex;flex-direction:column}
+html[data-portfolio-embed=accuracy] .metrics{margin:0 0 7px;grid-template-columns:repeat(7,minmax(0,1fr));flex:none}
+html[data-portfolio-embed=accuracy] .metrics div{padding:4px 7px}
+html[data-portfolio-embed=accuracy] dt{font-size:10px}
+html[data-portfolio-embed=accuracy] dd{font-size:15px}
+html[data-portfolio-embed=accuracy] .workspace{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) 195px}
+html[data-portfolio-embed=accuracy] .stage{height:100%;min-height:0}
+html[data-portfolio-embed=accuracy] aside{padding:9px 10px;max-height:100%;overflow:auto}
+html[data-portfolio-embed=accuracy] .caption{font-size:10px}
+html[data-portfolio-embed=guide] main>.sub,
+html[data-portfolio-embed=guide] #guide-sections,
+html[data-portfolio-embed=guide] main>.footer,
+html[data-portfolio-embed=guide] .simulation-panel{display:none}
+html[data-portfolio-embed=guide] .layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:10px}
+html[data-portfolio-embed=guide] .layout>.panel:first-child{grid-column:1;grid-row:1;padding:9px}
+html[data-portfolio-embed=guide] #cad-title{display:none}
+html[data-portfolio-embed=guide] .viewport{height:calc(100vh - 160px);min-height:220px;border-radius:6px}
+html[data-portfolio-embed=guide] .overlay{font-size:11px;padding:4px 7px;top:8px;left:8px;white-space:normal}
+html[data-portfolio-embed=guide] .controls{gap:6px;margin:8px 0;font-size:12px}
+html[data-portfolio-embed=guide] button{font-size:12px;padding:5px 8px}
+html[data-portfolio-embed=guide] .legend{font-size:11px;margin:5px 0;gap:12px}
+html[data-portfolio-embed=guide] #step-notice{display:none}
+html[data-portfolio-embed=guide] .instructions-panel{grid-column:2;grid-row:1;padding:12px;font-size:13px;max-height:calc(100vh - 16px);overflow:auto}
+html[data-portfolio-embed=guide] .instructions-panel h2{font-size:19px}
+html[data-portfolio-embed=guide] .instructions-panel .eyebrow{font-size:12px}
+html[data-portfolio-embed=guide] .instructions-panel .note{font-size:11px}
+html[data-portfolio-embed=guide] #actions{gap:5px}
+html[data-portfolio-embed=guide] #actions p{padding:6px 8px;margin-bottom:6px}
+@media(max-width:640px){
+ html[data-portfolio-embed=accuracy] .workspace{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:310px auto}
+ html[data-portfolio-embed=accuracy] .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html[data-portfolio-embed=accuracy] main{height:auto;min-height:100vh}
+ html[data-portfolio-embed=accuracy] aside{display:grid;grid-template-columns:1fr 1fr;width:100%;font-size:12px}
+ html[data-portfolio-embed=guide] .layout{grid-template-columns:1fr}
+ html[data-portfolio-embed=guide] .layout>.panel:first-child{grid-column:1;grid-row:1}
+ html[data-portfolio-embed=guide] .instructions-panel{grid-column:1;grid-row:2;max-height:none}
+ html[data-portfolio-embed=guide] .viewport{height:290px}
+}

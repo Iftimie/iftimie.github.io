@@ -1,0 +1,80 @@
+.reveal .embedded-slide .slide-heading{margin-bottom:18px}
+.reveal .embedded-slide .slide-heading h2{font-size:50px;line-height:1.08}
+.reveal .embedded-slide .slide-heading>p:last-child{font-size:22px;line-height:1.4;margin-top:14px}
+.inline-demo{height:410px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#e8eef0;display:flex;flex-direction:column}
+.inline-demo-toolbar{height:35px;flex:none;padding:5px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#40584f;font-size:14px}
+.inline-demo-toolbar button{border:0;background:#edf0e7;color:#284b40;border-radius:4px;padding:4px 10px;font:inherit}
+.inline-demo-stage{position:relative;flex:1;min-height:0}
+.inline-demo iframe{width:100%;height:100%;border:0;display:block;position:absolute;inset:0;opacity:0;background:#f4f7f7}
+.inline-demo .inline-demo-poster{width:100%;height:100%;object-fit:contain;background:#fff;position:absolute;inset:0}
+.reveal .inline-demo .inline-loading{position:absolute;left:15px;bottom:15px;padding:7px 12px;font-size:14px;background:#fffffff0;border-radius:4px;color:#40584f;z-index:1}
+.inline-demo.is-loaded iframe{opacity:1}
+.inline-demo.is-loaded .inline-demo-poster,.inline-demo.is-loaded .inline-loading{visibility:hidden}
+.demo-dialog{width:96vw;max-width:1800px;height:94dvh;max-height:94dvh;padding:14px;background:#fff}
+.demo-dialog .dialog-heading{height:40px;margin-bottom:8px}
+.demo-dialog .dialog-heading h2{font-size:20px;line-height:1.2}
+#expanded-demo{height:calc(100% - 48px)}
+#expanded-demo .inline-demo{height:100%;border:0}
+#expanded-demo .inline-demo-toolbar{display:none}
+.reveal .embedded-slide .slide-tail{margin-top:14px;gap:22px}
+.reveal .embedded-slide .slide-tail>.fine{font-size:15px;max-width:900px}
+.reveal #five-strategies .slide-heading h2{font-size:54px}
+.reveal #five-strategies .slide-heading>p:last-child{font-size:25px}
+.reveal #five-strategies .campaign-numbers{margin-top:30px}
+.reveal #five-strategies .campaign-numbers strong{font-size:125px}
+.reveal #five-strategies .campaign-thought{margin-top:28px;font-size:24px}
+.reveal #five-strategies .training-note{margin-top:14px}
+.benchmark-explainer .test-part-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.test-part-gallery figure{background:#e8ebe3;border-radius:7px;padding:10px}
+.test-part-gallery img{height:190px;width:100%;object-fit:contain;background:white;border-radius:4px}
+.test-part-gallery figcaption{font-size:17px;padding-top:8px;color:#4f675d}
+.repeat-loop{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px;padding:17px 23px;border-block:1px solid var(--line);font-size:24px}
+.repeat-loop b{color:var(--accent);font-weight:400;font-size:32px}
+.reveal .benchmark-explainer>p{font-size:23px;margin-top:18px;line-height:1.4}
+.cut-sequence{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#e9eef0}
+.cut-sequence-window{height:352px;overflow:hidden;position:relative}
+.reveal .cut-sequence-window img{display:block;width:132%;max-width:none;max-height:none;height:auto;transform:translate(-14%,-8%)}
+.cut-sequence-controls{display:flex;align-items:center;gap:12px;padding:12px 18px;background:#fff}
+.cut-sequence-controls>button{width:35px;height:34px;background:transparent;border:1px solid #c5d0c4;border-radius:4px;font-size:21px}
+#cut-sequence-steps{display:flex;gap:8px}
+#cut-sequence-steps button{width:31px;height:31px;border:0;background:#e4e9e0;border-radius:50%;font-size:15px}
+#cut-sequence-steps button[aria-current=true]{background:var(--teal);color:white}
+.reveal .cut-sequence-controls p{margin-left:auto;font-size:17px;color:#607267}
+.cut-sequence-controls strong{font-size:25px;font-weight:600;color:var(--accent);margin-right:5px}
+.reveal .cut-sequence-slide .slide-heading h2{font-size:52px}
+.reveal .cut-sequence-slide .slide-heading>p:last-child{font-size:23px}
+.reveal .cut-sequence-slide .slide-tail{margin-top:15px;justify-content:space-between}
+.reveal .cut-sequence-slide .slide-tail .fine{font-size:16px}
+.media-dialog{width:min(720px,92vw);padding:17px 20px;max-height:94dvh}
+.media-dialog .dialog-heading h2{font-size:25px;line-height:1.2;max-width:85%}
+.media-dialog video{display:block;width:100%;height:74dvh;object-fit:contain;background:#142b29;border-radius:6px;margin-top:15px}
+@media(max-width:800px){
+ .reveal .embedded-slide .slide-heading h2{font-size:35px}
+ .reveal .embedded-slide .slide-heading>p:last-child{font-size:17px}
+ .inline-demo{height:520px}
+ .inline-demo-toolbar{height:48px;font-size:11px;padding:5px 8px}
+ .inline-demo-toolbar button{flex:none;padding:5px;font-size:11px}
+ .reveal .embedded-slide .slide-tail>.fine{font-size:12px}
+ .reveal #five-strategies .slide-heading h2{font-size:37px}
+ .reveal #five-strategies .slide-heading>p:last-child{font-size:18px}
+ .reveal #five-strategies .campaign-numbers strong{font-size:70px}
+ .reveal #five-strategies .campaign-thought{font-size:18px}
+ .benchmark-explainer .test-part-gallery{gap:8px}
+ .test-part-gallery figure{padding:5px}
+ .test-part-gallery img{height:115px}
+ .test-part-gallery figcaption{font-size:11px}
+ .repeat-loop{gap:8px;font-size:13px;padding:12px 0}
+ .repeat-loop b{font-size:20px}
+ .reveal .benchmark-explainer>p{font-size:17px}
+ .reveal .cut-sequence-slide .slide-heading h2{font-size:36px}
+ .reveal .cut-sequence-slide .slide-heading>p:last-child{font-size:18px}
+ .cut-sequence-window{height:245px}
+ .reveal .cut-sequence-window img{width:235%;transform:translate(-25%,-8%)}
+ .cut-sequence-controls{padding:12px 9px;gap:6px;flex-wrap:wrap}
+ .cut-sequence-controls>button{width:29px;height:29px}
+ #cut-sequence-steps{gap:6px}
+ #cut-sequence-steps button{width:28px;height:28px}
+ .reveal .cut-sequence-controls p{width:100%;margin:7px 0 0;font-size:12px}
+ .cut-sequence-controls strong{font-size:21px}
+ .reveal .cut-sequence-slide .slide-tail .fine{font-size:12px}
+}

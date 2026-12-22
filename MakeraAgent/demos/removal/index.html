@@ -25,21 +25,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#121a25;--panel:#1b2635;--ink:#e7
   <div id="app" hidden>
     <div id="stock-history" class="notice"></div>
     <details id="comparison-panel" class="summary panel" hidden><summary style="cursor:pointer;font-weight:650">Starting-stock comparison</summary><p id="comparison-explanation" class="guide-help guide-note"></p><div class="table-wrap"><table id="comparison-table"><thead><tr><th>Operation</th><th>Baseline peak<br>% of preset</th><th>Current peak<br>% of preset</th><th>Baseline removal<br>mm³</th><th>Current removal<br>mm³</th></tr></thead><tbody></tbody></table></div></details>
-    <section class="guide-panel panel" aria-label="Plain language cutting assessment">
-      <div class="guide-top"><div><div id="guide-op" class="small"></div><span id="guide-verdict" class="guide-badge"></span><h2 id="guide-title" class="guide-title"></h2><p id="guide-explanation" class="guide-explanation"></p></div><button id="guide-jump" type="button" class="primary">Show the heaviest section</button></div>
-      <div class="guide-cards">
-        <div><div class="small">Heaviest 1 mm section</div><div id="guide-worst" class="guide-number"></div><div class="small">of this tool’s reference</div></div>
-        <div><div class="small">Typical section while cutting</div><div id="guide-typical" class="guide-number"></div><div class="small">median of sections that remove material</div></div>
-        <div><div class="small">Travel above reference</div><div id="guide-above" class="guide-number"></div><div class="small">of all assessed travel</div></div>
-        <div><div class="small">Travel removing no material</div><div id="guide-air" class="guide-number"></div><div class="small">may include necessary repositioning</div></div>
-      </div>
-      <p id="guide-action" class="guide-help"></p>
-      <details class="guide-reference"><summary id="guide-reference-title"></summary><p id="guide-reference-detail" class="guide-help"></p><p id="guide-coverage" class="small guide-note"></p></details>
-      <details class="guide-note"><summary>How to read this check</summary><p class="guide-help guide-note">We compare the simulated removal rate with the tool’s saved catalog condition for the selected material. The overview always checks the whole operation in complete 1 mm sections at its saved milling feed, even when you zoom or filter the plots. This reduces sensitivity to single simulation steps. Shorter spikes remain available in the technical view.</p><p class="guide-help guide-note">The colors are comparison bands: gray = no removal; blue = below 25% of reference; green = 25–100%; red = above 100%. The 25% boundary is a display aid, not a manufacturer limit. Light cuts can be intentional during finishing.</p><p class="guide-help guide-note">A red section is a reason to inspect the path, entry and stock left by previous passes. It is not a prediction that the bit will break. A green section does not check tooth-level chip thickness, tool stick-out, clamping or chip evacuation. <a href="https://www.secotools.com/article/controlling_mechanical_loads_in_milling_operations?language=en" target="_blank" rel="noopener">Why removal volume alone cannot establish cutter safety</a>.</p></details>
-    </section>
-    <section class="summary panel"><div class="section-title"><h2>Which operations need a closer look?</h2><span class="small">Whole operations · same 1 mm check · click a row to explore</span></div><div class="table-wrap"><table id="guidance-table" class="guidance-table"><thead><tr><th>Operation</th><th>Reference check</th><th>Heaviest section</th><th>Typical cutting</th><th>Travel above<br>reference</th><th>No material<br>removed</th></tr></thead><tbody></tbody></table></div></section>
-    <section class="summary panel advanced-only"><div class="section-title"><h2>Technical peak measurements</h2><span class="small">Click an operation to explore it. Values use all samples.</span></div><div class="table-wrap"><table id="summary-table"><thead><tr><th>Operation</th><th>Raw max<br>mm³ / stamp</th><th>Native peak<br>mm² / advance</th><th>1 mm peak<br>mm² / advance</th><th>1 mm peak<br>mm³/min equivalent</th></tr></thead><tbody></tbody></table></div></section>
-    <div class="workspace">
+    <div class="workspace" id="interactive-explorer">
       <aside class="controls panel" aria-label="Exploration controls">
         <h2>Explore this operation</h2>
         <label class="field basic-control"><span>Operation</span><select id="operation"></select></label>
@@ -78,6 +64,21 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#121a25;--panel:#1b2635;--ink:#e7
         <details class="details panel"><summary>Measurement definitions, coverage and limitations</summary><ul id="assumptions"></ul><p id="coverage" class="small" style="margin-top:12px"></p><p class="small" style="margin-top:8px">Normalized native values are undefined at zero advance. Fixed-distance windows are nonoverlapping and restart after uncaptured gaps; they are not exhaustive sliding-window maxima. Raw maximum markers show exact captured tool positions; window markers show interpolated window centres.</p></details>
       </main>
     </div>
+    <section class="guide-panel panel" aria-label="Plain language cutting assessment">
+      <div class="guide-top"><div><div id="guide-op" class="small"></div><span id="guide-verdict" class="guide-badge"></span><h2 id="guide-title" class="guide-title"></h2><p id="guide-explanation" class="guide-explanation"></p></div><button id="guide-jump" type="button" class="primary">Show the heaviest section</button></div>
+      <div class="guide-cards">
+        <div><div class="small">Heaviest 1 mm section</div><div id="guide-worst" class="guide-number"></div><div class="small">of this tool’s reference</div></div>
+        <div><div class="small">Typical section while cutting</div><div id="guide-typical" class="guide-number"></div><div class="small">median of sections that remove material</div></div>
+        <div><div class="small">Travel above reference</div><div id="guide-above" class="guide-number"></div><div class="small">of all assessed travel</div></div>
+        <div><div class="small">Travel removing no material</div><div id="guide-air" class="guide-number"></div><div class="small">may include necessary repositioning</div></div>
+      </div>
+      <p id="guide-action" class="guide-help"></p>
+      <details class="guide-reference"><summary id="guide-reference-title"></summary><p id="guide-reference-detail" class="guide-help"></p><p id="guide-coverage" class="small guide-note"></p></details>
+      <details class="guide-note"><summary>How to read this check</summary><p class="guide-help guide-note">We compare the simulated removal rate with the tool’s saved catalog condition for the selected material. The overview always checks the whole operation in complete 1 mm sections at its saved milling feed, even when you zoom or filter the plots. This reduces sensitivity to single simulation steps. Shorter spikes remain available in the technical view.</p><p class="guide-help guide-note">The colors are comparison bands: gray = no removal; blue = below 25% of reference; green = 25–100%; red = above 100%. The 25% boundary is a display aid, not a manufacturer limit. Light cuts can be intentional during finishing.</p><p class="guide-help guide-note">A red section is a reason to inspect the path, entry and stock left by previous passes. It is not a prediction that the bit will break. A green section does not check tooth-level chip thickness, tool stick-out, clamping or chip evacuation. <a href="https://www.secotools.com/article/controlling_mechanical_loads_in_milling_operations?language=en" target="_blank" rel="noopener">Why removal volume alone cannot establish cutter safety</a>.</p></details>
+    </section>
+    <section class="summary panel"><div class="section-title"><h2>Which operations need a closer look?</h2><span class="small">Whole operations · same 1 mm check · click a row to explore</span></div><div class="table-wrap"><table id="guidance-table" class="guidance-table"><thead><tr><th>Operation</th><th>Reference check</th><th>Heaviest section</th><th>Typical cutting</th><th>Travel above<br>reference</th><th>No material<br>removed</th></tr></thead><tbody></tbody></table></div></section>
+    <section class="summary panel advanced-only"><div class="section-title"><h2>Technical peak measurements</h2><span class="small">Click an operation to explore it. Values use all samples.</span></div><div class="table-wrap"><table id="summary-table"><thead><tr><th>Operation</th><th>Raw max<br>mm³ / stamp</th><th>Native peak<br>mm² / advance</th><th>1 mm peak<br>mm² / advance</th><th>1 mm peak<br>mm³/min equivalent</th></tr></thead><tbody></tbody></table></div></section>
+
     <footer class="footer"><span id="provenance"></span><p style="margin-top:5px">All data and plotting code are embedded in this page. No network connection or Studio session is used. Your exploration settings stay in this browser.</p></footer>
   </div>
 </div>
@@ -381,7 +382,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#121a25;--panel:#1b2635;--ink:#e7
       await Promise.all([Plotly.react($("spatial"),spatial,{...spatialLayout(scale),width:$("spatial").clientWidth,height:$("spatial").clientHeight},plotConfig()),Plotly.react($("travel"),travel.traces,{...travelLayout(travel),width:$("travel").clientWidth,height:$("travel").clientHeight},plotConfig())]);
       bindPlotEvents();renderCount++;
       $("cloud-count").textContent=`${number(displayed.length,0)} shown / ${number(filtered.length,0)} selected`;
-      $("status").textContent=state.view==="simple"?`${number(filtered.length,0)} sections in view. The overview above always assesses the whole operation.`:`${number(filtered.length,0)} valid samples selected. All are searched for peaks.`;
+      $("status").textContent=state.view==="simple"?`${number(filtered.length,0)} sections in view. The overview below always assesses the whole operation.`:`${number(filtered.length,0)} valid samples selected. All are searched for peaks.`;
       $("apply-travel-zoom").disabled=!zoomRange;
       document.documentElement.dataset.renderCount=renderCount;
     }finally{busy=false;if(queued){queued=false;requestRender();}}

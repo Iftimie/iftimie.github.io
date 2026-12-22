@@ -1,0 +1,340 @@
+{
+  "description": "Curated presentation assets; source identities without private machine paths",
+  "assets": [
+    {
+      "file": "assets/images/pcb.png",
+      "source": "codex-clipboard-7e6dff30-59cd-454f-b5f1-de54b1ef3dc5.png",
+      "source_sha256": "0fc33712d5d161497a61de5992a09aad7d41becd1120bbedf7fb27ff4c285059",
+      "sha256": "0fc33712d5d161497a61de5992a09aad7d41becd1120bbedf7fb27ff4c285059",
+      "bytes": 144750,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/first-3d.png",
+      "source": "codex-clipboard-74b28bab-0ac9-4372-a02b-4dec2d7ad484.png",
+      "source_sha256": "fa40b87cff95990bb5660704c6985af5a7e6e536571301ee11c1d04ffb9a1e64",
+      "sha256": "fa40b87cff95990bb5660704c6985af5a7e6e536571301ee11c1d04ffb9a1e64",
+      "bytes": 143218,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/hello-world.png",
+      "source": "codex-clipboard-f77999cf-a389-4e6a-86b0-a1a95d731db0.png",
+      "source_sha256": "bf1c19db0998c8c4fd6e1ed57dbd307ba0c0b4f1c22c571a481d6a98f964c9d4",
+      "sha256": "bf1c19db0998c8c4fd6e1ed57dbd307ba0c0b4f1c22c571a481d6a98f964c9d4",
+      "bytes": 379730,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/enclosure-top.png",
+      "source": "codex-clipboard-556b6823-8270-46c5-b45f-a26851d2a006.png",
+      "source_sha256": "0225b533193784f0b85f3d4295cb509a4320c97b02a6ac6d8f6aa88d2a04e1ef",
+      "sha256": "0225b533193784f0b85f3d4295cb509a4320c97b02a6ac6d8f6aa88d2a04e1ef",
+      "bytes": 311292,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/enclosure-bottom.png",
+      "source": "codex-clipboard-4736f877-81b1-4bae-a3a8-5dc6feb70aa5.png",
+      "source_sha256": "87b6110e85830fe780f08dbac9ef9b52361f628244da40ddcbb38e42f067e703",
+      "sha256": "87b6110e85830fe780f08dbac9ef9b52361f628244da40ddcbb38e42f067e703",
+      "bytes": 283966,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/face-hover.png",
+      "source": "codex-clipboard-266f1ba3-cf9c-4fc4-84a6-bfde9aac78e4.png",
+      "source_sha256": "697854425f17ccb7706791609a0760ea39364360c99bca95fae2ffa06dbce56f",
+      "sha256": "697854425f17ccb7706791609a0760ea39364360c99bca95fae2ffa06dbce56f",
+      "bytes": 583621,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/face-labels.png",
+      "source": "codex-clipboard-2553fe96-877d-4728-9d47-b5b5caee9118.png",
+      "source_sha256": "53c9e50c90401cad0d84c5139016ae42f242003d97b61357594d0d49bc78d908",
+      "sha256": "53c9e50c90401cad0d84c5139016ae42f242003d97b61357594d0d49bc78d908",
+      "bytes": 548106,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/face-colors.png",
+      "source": "codex-clipboard-024fead0-c160-4b0b-8b52-dfe2b4880502.png",
+      "source_sha256": "43e40d691e0b0f38c97ad8d78f54efb2d513117ce7a22870bab7eb094004d689",
+      "sha256": "43e40d691e0b0f38c97ad8d78f54efb2d513117ce7a22870bab7eb094004d689",
+      "bytes": 355113,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/face-detail.png",
+      "source": "codex-clipboard-6e16ba56-0ff9-4cc0-aa65-ef0357f83b37.png",
+      "source_sha256": "6db1dac3c0a4af9fff215dbed307aa9eba04cab676a9882169526ad5d8c88f42",
+      "sha256": "6db1dac3c0a4af9fff215dbed307aa9eba04cab676a9882169526ad5d8c88f42",
+      "bytes": 586674,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/hard-part.png",
+      "source": "codex-clipboard-7ca39b1a-46bf-4529-b158-d0ef365ab113.png",
+      "source_sha256": "a944815f021613f39e8a8866f56c72295bba10086a8a6b27dcaa2b388547e9c5",
+      "sha256": "a944815f021613f39e8a8866f56c72295bba10086a8a6b27dcaa2b388547e9c5",
+      "bytes": 234209,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/setup-frame.png",
+      "source": "codex-clipboard-756a567f-5976-44b0-9e88-5dc77d291ba7.png",
+      "source_sha256": "9f7b99cabe9ec22c3e489e68d7265cff893c0426376489f657f91b6e6637379e",
+      "sha256": "9f7b99cabe9ec22c3e489e68d7265cff893c0426376489f657f91b6e6637379e",
+      "bytes": 38720,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/setup-guide.png",
+      "source": "codex-clipboard-a81fd8cc-d6b2-4fa0-a34a-5afe7127667e.png",
+      "source_sha256": "307e2b210cdf4bcc4013295774eded647571ba306ad5c4b480381c58514fb61e",
+      "sha256": "307e2b210cdf4bcc4013295774eded647571ba306ad5c4b480381c58514fb61e",
+      "bytes": 443791,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/complex-faces.png",
+      "source": "codex-clipboard-d86853d7-f4a4-4356-9358-4e3854a46713.png",
+      "source_sha256": "f31164723c11be3c597fe0c1822efc87665927b4b5ec010ad76e192da08021df",
+      "sha256": "f31164723c11be3c597fe0c1822efc87665927b4b5ec010ad76e192da08021df",
+      "bytes": 534262,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/stock-closeup.png",
+      "source": "codex-clipboard-5a484ddf-0447-42d6-bf67-073c9b0e9849.png",
+      "source_sha256": "0e53ed30f3088ddce3cec730263b38f927649ef6569bb20f717873161f91f323",
+      "sha256": "0e53ed30f3088ddce3cec730263b38f927649ef6569bb20f717873161f91f323",
+      "bytes": 770898,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/stock-marked.png",
+      "source": "codex-clipboard-2226b0ee-76e4-4484-95f9-0e6918549a7a.png",
+      "source_sha256": "31f12d480b27c0216379293a4e741b27a6928fb3407fbf21ac0d417cc65763c1",
+      "sha256": "31f12d480b27c0216379293a4e741b27a6928fb3407fbf21ac0d417cc65763c1",
+      "bytes": 1024252,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/stock-accuracy.png",
+      "source": "codex-clipboard-82c16fb1-a734-4264-b3ec-6a762fafb9e5.png",
+      "source_sha256": "effb043d6c96df7725cca5299fc03230e0c47250111e9011108e501b3201e9b1",
+      "sha256": "effb043d6c96df7725cca5299fc03230e0c47250111e9011108e501b3201e9b1",
+      "bytes": 585191,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/images/crossed-m-cad.png",
+      "source": "codex-clipboard-3e07dd4d-4b8d-4707-9831-1a44ccbc164e.png",
+      "source_sha256": "ec80e98c2e6aed09d869995eedc0f31747ec6e2c182611a1b7bb6abb51d19831",
+      "sha256": "ec80e98c2e6aed09d869995eedc0f31747ec6e2c182611a1b7bb6abb51d19831",
+      "bytes": 198308,
+      "description": "User-supplied Studio screenshot / CAD or simulation view"
+    },
+    {
+      "file": "assets/video/finished-m.mp4",
+      "source": "WhatsApp Video 2026-12-22 at 13.47.52.mp4",
+      "source_sha256": "5d3d406d1dd381b58ccb1d0954cd13259528771ac78c0420a7c59afa5b8b1cac",
+      "sha256": "5d3d406d1dd381b58ccb1d0954cd13259528771ac78c0420a7c59afa5b8b1cac",
+      "bytes": 5960676,
+      "description": "Finished physical M, turned by hand"
+    },
+    {
+      "file": "assets/images/finished-m-poster.jpg",
+      "sha256": "9dde8e44fbfb9bd4e9839d6496e4bf44386aea5f2d93e18bbb1e9fbcc0a370c5",
+      "source": "WhatsApp Video 2026-12-22 at 13.47.52.mp4",
+      "description": "Video frame at 0.5 seconds; original orientation"
+    },
+    {
+      "file": "assets/video/machining-m.mp4",
+      "source": "WhatsApp Video 2026-12-22 at 13.48.24.mp4",
+      "source_sha256": "04edd6e4e5237e731e31b53058aa413d9a2a422295117b53cb436eb7dd99d2ab",
+      "sha256": "04edd6e4e5237e731e31b53058aa413d9a2a422295117b53cb436eb7dd99d2ab",
+      "bytes": 14845905,
+      "description": "Physical machining of the M within its surrounding waste stock"
+    },
+    {
+      "file": "assets/images/machining-m-poster.jpg",
+      "sha256": "e91e2598f237ddfd9c269813abe9decb43a4bca9681363ee305754c94f687591",
+      "source": "WhatsApp Video 2026-12-22 at 13.48.24.mp4",
+      "description": "Video frame at 0.5 seconds; original orientation"
+    },
+    {
+      "file": "assets/video/preparing-stock.mp4",
+      "source": "WhatsApp Video 2026-12-22 at 13.48.57.mp4",
+      "source_sha256": "9b58184395c057cbaf1ee7823004a4688a7f5b937339ff3e253630cc31ccffe2",
+      "sha256": "9b58184395c057cbaf1ee7823004a4688a7f5b937339ff3e253630cc31ccffe2",
+      "bytes": 1771975,
+      "description": "Physical stock preparation"
+    },
+    {
+      "file": "assets/images/preparing-stock-poster.jpg",
+      "sha256": "8bdc8d5cc9357955647684d7089e3424f8571f6d90b55fb564d65a5d0140851d",
+      "source": "WhatsApp Video 2026-12-22 at 13.48.57.mp4",
+      "description": "Video frame at 0.5 seconds; original orientation"
+    },
+    {
+      "file": "assets/images/machine-closeup.jpg",
+      "source": "WhatsApp Image 2026-12-22 at 13.48.56.jpeg",
+      "source_sha256": "7dc40675d1c86ec9f94fb656ca3bd37a3db6b8496b4108b977a2c53245f8ad11",
+      "sha256": "7dc40675d1c86ec9f94fb656ca3bd37a3db6b8496b4108b977a2c53245f8ad11",
+      "bytes": 634636,
+      "description": "User photograph of actual Z1 Pro machining"
+    },
+    {
+      "file": "assets/images/stock-in-vise.jpg",
+      "source": "WhatsApp Image 2026-12-22 at 13.48.56 (1).jpeg",
+      "source_sha256": "d69ba63640722ab964b0db93521759215f9bea65728eabffe360871993aac1d6",
+      "sha256": "d69ba63640722ab964b0db93521759215f9bea65728eabffe360871993aac1d6",
+      "bytes": 791708,
+      "description": "User photograph of actual Z1 Pro machining"
+    },
+    {
+      "file": "demos/early-setup-guide.html",
+      "source": "guide.html",
+      "source_sha256": "eabef5beb9520d74ad9385e0ed3e3ecfc8a6cb1d8a4dab71b56ea10fa6b271fa",
+      "sha256": "eabef5beb9520d74ad9385e0ed3e3ecfc8a6cb1d8a4dab71b56ea10fa6b271fa",
+      "bytes": 7434910,
+      "description": "Early setup-guide experiment; original expected CAD and independent stock previews remain labeled"
+    },
+    {
+      "file": "demos/stock-accuracy.html",
+      "source": "overlay.html",
+      "source_sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
+      "sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
+      "bytes": 10443323,
+      "description": "Recorded interactive CAD/stock accuracy comparison"
+    },
+    {
+      "file": "demos/agent-walkthrough.html",
+      "source": "makera-demo.html",
+      "source_sha256": "42a6c5abba9f0af2a91682ec4941812f79225a4ec38c83ebb27adb653803b43d",
+      "sha256": "42a6c5abba9f0af2a91682ec4941812f79225a4ec38c83ebb27adb653803b43d",
+      "bytes": 6550105,
+      "description": "Recorded STEP-to-stock agent demo"
+    },
+    {
+      "file": "demos/bar-preparation.html",
+      "source": "bar-preparation-guide.html",
+      "source_sha256": "b27b2673fa3cf171e79fc691586e463ab7554a62ccc006a04b1d7b9ffbfc7b09",
+      "sha256": "b27b2673fa3cf171e79fc691586e463ab7554a62ccc006a04b1d7b9ffbfc7b09",
+      "bytes": 4142107,
+      "description": "M stock-preparation guide"
+    },
+    {
+      "file": "demos/m-guide-v2.html",
+      "source": "guide.html",
+      "source_sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
+      "sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
+      "bytes": 44583938,
+      "description": "Earlier M setup-guide revision"
+    },
+    {
+      "file": "demos/m-guide-v3.html",
+      "source": "guide.html",
+      "source_sha256": "dbdb0268ad419850da640c50a0aa1b7a67ecffac6fba1d0df0e1dfe5f56e58ca",
+      "sha256": "dbdb0268ad419850da640c50a0aa1b7a67ecffac6fba1d0df0e1dfe5f56e58ca",
+      "bytes": 52490268,
+      "description": "Revised M setup guide with retained stock evidence"
+    },
+    {
+      "file": "demos/removal/index.html",
+      "source": "index.html",
+      "source_sha256": "e5c324fbf1906f9ab0c9dc93951a3f18f3a8360f6ff7e55efdaa0f5c13fe16cb",
+      "sha256": "e5c324fbf1906f9ab0c9dc93951a3f18f3a8360f6ff7e55efdaa0f5c13fe16cb",
+      "bytes": 17670558,
+      "description": "Corrected first-six-operation removal explorer, starting from completed Top stock"
+    },
+    {
+      "file": "demos/removal/stock-diff.html",
+      "source": "stock-diff.html",
+      "source_sha256": "8583336da232d5db270605d8b99ec60604dbd35111dfc54c6f890a44f231d2e0",
+      "sha256": "8583336da232d5db270605d8b99ec60604dbd35111dfc54c6f890a44f231d2e0",
+      "bytes": 32191773,
+      "description": "Three synchronized stock/cutter/position views, defaulting to selected sample 3332"
+    },
+    {
+      "file": "assets/images/walkthrough.png",
+      "source": "preview.png",
+      "source_sha256": "5d55b4da5a0f34490a279f5eae8b2434caa38e0990297c6ac9bcc80647fdf03c",
+      "sha256": "5d55b4da5a0f34490a279f5eae8b2434caa38e0990297c6ac9bcc80647fdf03c",
+      "bytes": 130756,
+      "description": "Recorded agent walkthrough preview; visible actions and submitted explanations"
+    },
+    {
+      "file": "assets/images/operation-evidence.png",
+      "source": "operation-preview.png",
+      "source_sha256": "0936d61a8a53c5baaf3271c1e59662c6301012ab0f3a288efd51fe1e5a796156",
+      "sha256": "0936d61a8a53c5baaf3271c1e59662c6301012ab0f3a288efd51fe1e5a796156",
+      "bytes": 222817,
+      "description": "Recorded agent walkthrough preview; visible actions and submitted explanations"
+    },
+    {
+      "file": "assets/images/agent-actions.png",
+      "source": "action-preview.png",
+      "source_sha256": "d992c4ba87ffeb3020389131b628b3c5aed801bad12bc28f52bb5558577bc10a",
+      "sha256": "d992c4ba87ffeb3020389131b628b3c5aed801bad12bc28f52bb5558577bc10a",
+      "bytes": 160760,
+      "description": "Recorded agent walkthrough preview; visible actions and submitted explanations"
+    },
+    {
+      "file": "assets/images/m-final-simulation.png",
+      "source": "final-native-part.png",
+      "source_sha256": "8f79158ad7b360bfbf28fce92a82b92a22a42a2371661e7f3c66c97278140c14",
+      "sha256": "8f79158ad7b360bfbf28fce92a82b92a22a42a2371661e7f3c66c97278140c14",
+      "bytes": 318741,
+      "description": "Native M simulation; not a photograph"
+    },
+    {
+      "file": "assets/images/m-stock-review.png",
+      "source": "final-stock-discrepancies.png",
+      "source_sha256": "3c523bb7d6acf5b0ddc58fb89cdf2152083f02d5a127080c5191abf84e9398a0",
+      "sha256": "3c523bb7d6acf5b0ddc58fb89cdf2152083f02d5a127080c5191abf84e9398a0",
+      "bytes": 682950,
+      "description": "Recorded M stock review"
+    },
+    {
+      "file": "assets/images/removal-peaks.png",
+      "source": "peak-locations.png",
+      "source_sha256": "b806f6e4ee159d24b9be1590061073891f56dd3bb993103e9754d2c1d74003d8",
+      "sha256": "b806f6e4ee159d24b9be1590061073891f56dd3bb993103e9754d2c1d74003d8",
+      "bytes": 1318526,
+      "description": "Measured peak locations from the corrected seeded capture"
+    },
+    {
+      "file": "evidence/benchmark-data.json",
+      "description": "Allowlisted benchmark outcome fields only; raw prompts, cloud identities, logs and local machine paths are excluded",
+      "sha256": "4a0bad861de9fafa1163b18d87f9a8a10bdca9ded16936c48286d73e59405599"
+    },
+    {
+      "file": "vendor/reveal/reveal.js",
+      "source": "https://registry.npmjs.org/reveal.js/-/reveal.js-5.2.1.tgz",
+      "sha256": "46538b52db48724192f59bf46f5e851a18e302777c46f4a34c32709d010d6a29",
+      "description": "reveal.js 5.2.1, MIT; pinned npm package integrity verified"
+    },
+    {
+      "file": "vendor/reveal/reveal.css",
+      "source": "https://registry.npmjs.org/reveal.js/-/reveal.js-5.2.1.tgz",
+      "sha256": "68f915a11ebf7203c0446576b7e952ff61c5dd02134a8a226ffaf62ed42136d2",
+      "description": "reveal.js 5.2.1, MIT; pinned npm package integrity verified"
+    },
+    {
+      "file": "vendor/reveal/LICENSE",
+      "source": "https://registry.npmjs.org/reveal.js/-/reveal.js-5.2.1.tgz",
+      "sha256": "34014800f4126ac2525e224166f099f26628612e95c41f76d70841b63138c989",
+      "description": "reveal.js 5.2.1, MIT; pinned npm package integrity verified"
+    },
+    {
+      "file": "assets/images/stock-diff-preview.png",
+      "sha256": "d6037b4367c1f18a3ecbbb9794ee0c62a5f6b8c9c99886129995d185a0175386",
+      "description": "Static display-sampled preview of retained native diff payload: stock XY columns sampled every fourth cell, actual cutter mesh at 1 mm sample 3332, recorded removal-map points. Full linked viewer retains original captured grid.",
+      "source_payload_sha256": "54a9085b79d4d39e5576a60dec02b388f048dfa7e0aa3beaf0a83c1bc64f9ba4"
+    }
+  ]
+}

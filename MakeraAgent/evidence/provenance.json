@@ -141,9 +141,10 @@
       "file": "assets/video/finished-m.mp4",
       "source": "WhatsApp Video 2026-12-22 at 13.47.52.mp4",
       "source_sha256": "5d3d406d1dd381b58ccb1d0954cd13259528771ac78c0420a7c59afa5b8b1cac",
-      "sha256": "5d3d406d1dd381b58ccb1d0954cd13259528771ac78c0420a7c59afa5b8b1cac",
-      "bytes": 5960676,
-      "description": "Finished physical M, turned by hand"
+      "sha256": "5bd8cd073b2a38086645155ec15e5f17d2a4b766de8eae21dd62eb398aaef63d",
+      "bytes": 2011200,
+      "description": "Finished physical M, turned by hand",
+      "presentation_adaptation": "Web copy: H.264 CRF 27, 450 x 800 portrait, variable frame timing retained, AAC audio bitstream copied unchanged, MP4 faststart."
     },
     {
       "file": "assets/images/finished-m-poster.jpg",
@@ -155,9 +156,10 @@
       "file": "assets/video/machining-m.mp4",
       "source": "WhatsApp Video 2026-12-22 at 13.48.24.mp4",
       "source_sha256": "04edd6e4e5237e731e31b53058aa413d9a2a422295117b53cb436eb7dd99d2ab",
-      "sha256": "04edd6e4e5237e731e31b53058aa413d9a2a422295117b53cb436eb7dd99d2ab",
-      "bytes": 14845905,
-      "description": "Physical machining of the M within its surrounding waste stock"
+      "sha256": "3b62b0dd368cb0f539de14ace62cb7cfa3246eefd43e5c6c74377bcaaca6af29",
+      "bytes": 4286769,
+      "description": "Physical machining of the M within its surrounding waste stock",
+      "presentation_adaptation": "Web copy: H.264 CRF 27, 450 x 800 portrait, variable frame timing retained, AAC audio bitstream copied unchanged, MP4 faststart."
     },
     {
       "file": "assets/images/machining-m-poster.jpg",
@@ -169,9 +171,10 @@
       "file": "assets/video/preparing-stock.mp4",
       "source": "WhatsApp Video 2026-12-22 at 13.48.57.mp4",
       "source_sha256": "9b58184395c057cbaf1ee7823004a4688a7f5b937339ff3e253630cc31ccffe2",
-      "sha256": "9b58184395c057cbaf1ee7823004a4688a7f5b937339ff3e253630cc31ccffe2",
-      "bytes": 1771975,
-      "description": "Physical stock preparation"
+      "sha256": "4d0da8da8b4574b4a1285c9a89e7518ec932b36d91fd2d1190a885ade4e9e26d",
+      "bytes": 651391,
+      "description": "Physical stock preparation",
+      "presentation_adaptation": "Web copy: H.264 CRF 27, 450 x 800 portrait, variable frame timing retained, AAC audio bitstream copied unchanged, MP4 faststart."
     },
     {
       "file": "assets/images/preparing-stock-poster.jpg",
@@ -360,8 +363,12 @@
     },
     {
       "file": "assets/video/related-cut.mp4",
-      "sha256": "5f63615e9536f52bdd43c29fed7622bc88364d5f68d1b8f486a0defc6586f791",
-      "description": "User-selected related cutting footage; not the unrecorded noisy ball-nose pass"
+      "sha256": "6804c26232d8df94c13e6c2e9fedb4efb4d046207db1a4b485f7f531acb04b61",
+      "description": "User-selected related cutting footage; not the unrecorded noisy ball-nose pass",
+      "source_sha256": "5f63615e9536f52bdd43c29fed7622bc88364d5f68d1b8f486a0defc6586f791",
+      "source": "WhatsApp Video 2026-12-22 at 13.48.52.mp4",
+      "bytes": 1344150,
+      "presentation_adaptation": "Web copy: H.264 CRF 27, 450 x 800 portrait, variable frame timing retained, AAC audio bitstream copied unchanged, MP4 faststart."
     },
     {
       "file": "assets/images/related-cut-poster.jpg",

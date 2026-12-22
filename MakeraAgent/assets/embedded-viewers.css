@@ -18,6 +18,7 @@ html[data-portfolio-embed=guide] .simulation-panel{display:none}
 html[data-portfolio-embed=guide] .layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:10px}
 html[data-portfolio-embed=guide] .layout>.panel:first-child{grid-column:1;grid-row:1;padding:9px}
 html[data-portfolio-embed=guide] #cad-title{display:none}
+html[data-portfolio-embed=guide] #annotation-labels{display:none!important}
 html[data-portfolio-embed=guide] .viewport{height:calc(100vh - 160px);min-height:220px;border-radius:6px}
 html[data-portfolio-embed=guide] .overlay{font-size:11px;padding:4px 7px;top:8px;left:8px;white-space:normal}
 html[data-portfolio-embed=guide] .controls{gap:6px;margin:8px 0;font-size:12px}

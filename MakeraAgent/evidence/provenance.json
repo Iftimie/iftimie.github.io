@@ -207,10 +207,10 @@
       "file": "demos/stock-accuracy.html",
       "source": "overlay.html",
       "source_sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
-      "sha256": "afe7c306be8a331a43beddac3cecd4a068cd4e1214070a75c41ad749ed2f25da",
+      "sha256": "7977730127d4e9ad7946a68dc7920ba2710569a477e23aa8ae171f391181f962",
       "bytes": 10443323,
       "description": "Recorded interactive CAD/stock accuracy comparison",
-      "presentation_adaptation": "Added a compact presentation embed mode; comparison data unchanged."
+      "presentation_adaptation": "Compact portfolio embed mode with versioned stylesheet; comparison payload unchanged."
     },
     {
       "file": "demos/agent-walkthrough.html",
@@ -232,10 +232,10 @@
       "file": "demos/m-guide-v2.html",
       "source": "guide.html",
       "source_sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
-      "sha256": "86420442ecf92354290ac69338fcabb88903082d773a1925d2658b763bdcf0c6",
+      "sha256": "47d59bfb8269fd130f28d484678d94a976a26374ad2d1dbeb460e1b38ed0c1a2",
       "bytes": 44583938,
       "description": "Earlier M setup-guide revision",
-      "presentation_adaptation": "Added a compact presentation embed mode; guide steps and data unchanged."
+      "presentation_adaptation": "Compact portfolio embed mode with versioned stylesheet; guide and simulation payloads unchanged. Guide labels hidden only in the embedded presentation."
     },
     {
       "file": "demos/m-guide-v3.html",
@@ -367,6 +367,12 @@
       "file": "assets/images/related-cut-poster.jpg",
       "sha256": "af426b02c0c4d0971ffbf9bc6327eae09ad61ecae8887ffb1b644edf722cf35f",
       "description": "Frame at 0.5 seconds of the related cutting clip"
+    },
+    {
+      "file": "assets/images/evaluation-factory.png",
+      "sha256": "e834af767ac9b0cf37766f5a58f8e6d8d5461db39011762ec167be20b63cd232",
+      "description": "User-approved AI-generated 2D conceptual illustration: five Makera Studio VM workers evaluate skill variations on the same dataset and feed results into refined instructions; not a screenshot of a real distributed run.",
+      "generator": "Built-in image generation; final edit replaced two part thumbnails and revised the dataset and hyperparameter-search labels."
     },
     {
       "file": "assets/images/stock-diff-preview.png",

@@ -5,6 +5,7 @@ const $ = id => document.getElementById(id);
 let deck;
 
 async function main() {
+  redirectRetiredSlides();
   deck = new Reveal({
     width: 1440, height: 900, margin: 0, center: false, controls: false,
     progress: false, hash: true, hashOneBasedIndex: true, respondToHashChanges: true,
@@ -27,9 +28,16 @@ async function main() {
   loadBenchmark().catch(error => {
     console.warn('Benchmark preview unavailable', error);
     $('case-wall').textContent = '28 benchmark parts · simple shapes, complex features, multiple setups and PCBs.';
-    $('strategy-chart').textContent = 'Explore the complete strategy results using the benchmark archive link.';
   });
   document.documentElement.dataset.storyReady = 'true';
+}
+
+function redirectRetiredSlides() {
+  const replacement = {
+    '#/first-benchmark': '#/five-strategies',
+    '#/a-working-default': '#/check-the-shape'
+  }[location.hash];
+  if (replacement) history.replaceState(null, '', replacement);
 }
 
 function configureViewport() {
@@ -148,6 +156,12 @@ function bindCutSequence() {
     image.alt = `Recorded cutter selection ${selection.index}. ${selection.caption}`;
     image.setAttribute('aria-label', `Enlarge image: ${image.alt}`);
     image.dataset.caption = `Selection ${selection.index} · ${selection.volume.toFixed(2)} mm³ removed over 1 mm of travel. ${selection.caption}`;
+    const timeline = $('cut-timeline-image');
+    timeline.src = image.src;
+    timeline.removeAttribute('data-src');
+    timeline.alt = `Removal timeline with cutter selection ${selection.index} highlighted`;
+    timeline.setAttribute('aria-label', `Enlarge image: ${timeline.alt}`);
+    timeline.dataset.caption = image.dataset.caption;
     $('cut-volume').textContent = `${selection.volume.toFixed(2)} mm³`;
     $('cut-selection-caption').textContent = `Selection ${selection.index} · ${selection.caption}`;
     $('cut-open-viewer').href = `demos/removal/stock-diff.html#basis=1&index=${selection.index}`;
@@ -199,7 +213,6 @@ async function loadBenchmark() {
   const data = window.MAKERA_BENCHMARK_DATA;
   if (!data) throw Error('The bundled benchmark data did not load.');
   renderCaseWall(data.campaigns.strategies.rows);
-  renderStrategies(data.strategies);
 }
 
 function renderCaseWall(rows) {
@@ -209,24 +222,6 @@ function renderCaseWall(rows) {
     const label = document.createElement('span'); label.textContent = name.replace(/^\d+-/, '').replaceAll('-', ' ');
     item.append(number, label); $('case-wall').append(item);
   }
-}
-
-function renderStrategies(strategies) {
-  const root = $('strategy-chart');
-  const heading = document.createElement('p'); heading.className = 'chart-context'; heading.textContent = 'Median simulated volume overlap'; root.append(heading);
-  for (const strategy of strategies) {
-    const row = document.createElement('div'); row.className = 'strategy-row';
-    const header = document.createElement('div'); header.className = 'strategy-row-head';
-    const name = document.createElement('span'); name.textContent = `S${strategy.id} · ${strategy.name}`;
-    const value = document.createElement('strong'); value.textContent = `${strategy.median_iou_pct.toFixed(2)}%`;
-    header.append(name, value);
-    const track = document.createElement('div'); track.className = 'bar-track';
-    const fill = document.createElement('span'); fill.style.width = `${strategy.median_iou_pct}%`; track.append(fill);
-    row.append(header, track); root.append(row);
-  }
-  const note = document.createElement('p'); note.className = 'fine';
-  note.textContent = '10 December experiments. Each strategy has 28 trials; 24–26 have stock measurements. These medians summarize the measured cases, not quality approvals or a controlled physical machining test.';
-  root.append(note);
 }
 
 main().catch(error => {

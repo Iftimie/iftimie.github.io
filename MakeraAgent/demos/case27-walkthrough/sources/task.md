@@ -1,0 +1,5 @@
+Machine the top-side features of this part in acrylic on a Makera Z1 Pro. The rectangular blank is 80 × 60 × 30 mm in the machining setup. Keep the original part dimensions. Orient the supplied geometry with the two tall blocks, sloped and rounded roofs, and stepped flats facing up. Both STEP files share the same source frame. Rotate both shapes +90 degrees about Z and center the blank in the machining setup.
+
+Shape the complete accessible top-side geometry, including the open spaces between the raised features. Leave a continuous 2 mm backing across the entire blank. Keep the part attached and defer perimeter release. Use acrylic cutter profiles. A proposed long-reach local cutter is permissible if its dimensions and procurement assumptions are explicit. Inspect the final cumulative stock against the target and intended backing, and report any remaining departures.
+
+Save the native project, operation order, feature coverage, native motion report and matched CAD and simulated stock views. Provide a software machining proposal for review.

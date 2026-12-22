@@ -2,7 +2,10 @@
 .reveal .embedded-slide .slide-heading h2{font-size:50px;line-height:1.08}
 .reveal .embedded-slide .slide-heading>p:last-child{font-size:22px;line-height:1.4;margin-top:14px}
 .inline-demo{height:410px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#e8eef0;display:flex;flex-direction:column}
-.inline-demo-toolbar{height:35px;flex:none;padding:5px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#40584f;font-size:14px}
+.inline-demo-toolbar{min-height:68px;flex:none;padding:9px 14px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#e9eee5;color:#40584f;border-left:4px solid var(--accent);border-bottom:1px solid var(--line);font-size:14px}
+.inline-demo-toolbar>span{display:flex;flex-direction:column;gap:3px;min-width:0}
+.inline-demo-toolbar strong{font-size:20px;line-height:1.2;color:var(--accent);font-weight:700}
+.inline-demo-toolbar small{font-size:14px;line-height:1.25;color:var(--ink)}
 .inline-demo-toolbar button{border:0;background:#edf0e7;color:#284b40;border-radius:4px;padding:4px 10px;font:inherit}
 .inline-demo-stage{position:relative;flex:1;min-height:0;display:grid;place-items:center}
 .inline-demo iframe{width:100%;height:100%;border:0;display:block;position:absolute;inset:0;opacity:0;background:#f4f7f7}
@@ -14,7 +17,14 @@
 .demo-dialog .dialog-heading h2{font-size:20px;line-height:1.2}
 #expanded-demo{height:calc(100% - 48px)}
 #expanded-demo .inline-demo{height:100%;border:0}
-#expanded-demo .inline-demo-toolbar{display:none}
+#expanded-demo .inline-demo-toolbar{display:flex}
+#expanded-demo [data-expand-demo]{display:none}
+.interaction-emphasis{font-weight:700;color:var(--teal);background:#e5eee7;padding:2px 4px;border-radius:3px}
+.pcb-clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.pcb-clips figure{min-width:0;margin:0}
+.pcb-clips video{display:block;width:100%;aspect-ratio:9/16;max-height:520px;object-fit:contain;background:var(--dark);border-radius:8px}
+.pcb-clips figcaption{font-size:14px;line-height:1.4;padding-top:9px}
+.reveal .pcb-play-hint{font-size:14px;margin:17px 0 12px;color:var(--muted)}
 .reveal .embedded-slide .slide-tail{margin-top:14px;gap:22px}
 .reveal .embedded-slide .slide-tail>.fine{font-size:15px;max-width:900px}
 .reveal #five-strategies .slide-heading h2{font-size:54px}
@@ -56,8 +66,13 @@
  .reveal .embedded-slide .slide-heading h2{font-size:35px}
  .reveal .embedded-slide .slide-heading>p:last-child{font-size:17px}
  .inline-demo{height:520px}
- .inline-demo-toolbar{height:48px;font-size:11px;padding:5px 8px}
+ .inline-demo-toolbar{height:auto;min-height:78px;font-size:11px;padding:8px 10px}
+ .inline-demo-toolbar strong{font-size:17px}
+ .inline-demo-toolbar small{font-size:12px}
  .inline-demo-toolbar button{flex:none;padding:5px;font-size:11px}
+ .pcb-clips{gap:12px}
+ .pcb-clips figcaption{font-size:11px}
+ .reveal .pcb-play-hint{font-size:12px}
  .reveal .embedded-slide .slide-tail>.fine{font-size:12px}
  .reveal #five-strategies .slide-heading h2{font-size:37px}
  .strategy-lab{grid-template-columns:minmax(0,1fr);gap:22px}

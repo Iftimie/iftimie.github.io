@@ -20,6 +20,7 @@ async function main() {
   bindInlineDemos();
   bindCutSequence();
   bindMediaDialog();
+  bindExclusivePlayback();
   await deck.initialize();
   configureViewport();
   deck.on('slidechanged', event => updateSlide(event.currentSlide, event.previousSlide));
@@ -62,19 +63,63 @@ function bindNavigation() {
 }
 
 function buildContents() {
-  slides.forEach((slide, index) => {
-    const item = document.createElement('button');
-    const number = document.createElement('span');
-    number.className = 'toc-number'; number.textContent = String(index + 1).padStart(2, '0');
-    const label = document.createElement('span'); label.textContent = slide.dataset.title;
-    item.append(number, label); item.dataset.slide = index;
-    item.addEventListener('click', () => { $('contents-dialog').close(); deck.slide(index); });
-    $('contents-list').append(item);
-    const segment = document.createElement('button');
-    segment.setAttribute('aria-label', `Slide ${index + 1}: ${slide.dataset.title}`);
-    segment.addEventListener('click', () => deck.slide(index));
-    $('progress-track').append(segment);
+  collectChapters().forEach((chapter, chapterIndex) => {
+    const group = document.createElement('details');
+    group.className = 'contents-chapter';
+    group.dataset.chapter = chapter.name;
+    group.append(createChapterSummary(chapter, chapterIndex));
+    const list = document.createElement('div');
+    list.className = 'chapter-slides';
+    chapter.entries.forEach(({slide, index}, position) => {
+      list.append(createContentsItem(slide, index));
+      $('progress-track').append(createProgressSegment(slide, index, position === 0));
+    });
+    group.append(list);
+    $('contents-list').append(group);
   });
+}
+
+function collectChapters() {
+  const chapters = [];
+  slides.forEach((slide, index) => {
+    if (chapters.at(-1)?.name !== slide.dataset.chapter) {
+      chapters.push({name: slide.dataset.chapter, entries: []});
+    }
+    chapters.at(-1).entries.push({slide, index});
+  });
+  return chapters;
+}
+
+function createChapterSummary(chapter, chapterIndex) {
+  const summary = document.createElement('summary');
+  const title = document.createElement('span');
+  title.textContent = `${String(chapterIndex + 1).padStart(2, '0')} · ${chapter.name}`;
+  const range = document.createElement('span');
+  range.className = 'chapter-range';
+  const first = chapter.entries[0].index + 1, last = chapter.entries.at(-1).index + 1;
+  range.textContent = first === last ? `Slide ${first}` : `Slides ${first}–${last}`;
+  summary.append(title, range);
+  return summary;
+}
+
+function createContentsItem(slide, index) {
+  const item = document.createElement('button');
+  const number = document.createElement('span');
+  number.className = 'toc-number'; number.textContent = String(index + 1).padStart(2, '0');
+  const label = document.createElement('span');
+  label.textContent = slide.classList.contains('chapter-divider') ? 'Chapter introduction' : slide.dataset.title;
+  item.append(number, label); item.dataset.slide = index;
+  item.addEventListener('click', () => { $('contents-dialog').close(); deck.slide(index); });
+  return item;
+}
+
+function createProgressSegment(slide, index, chapterStart) {
+  const segment = document.createElement('button');
+  segment.dataset.chapterStart = String(chapterStart);
+  segment.title = `${slide.dataset.chapter} · ${slide.dataset.title}`;
+  segment.setAttribute('aria-label', `Slide ${index + 1}: ${slide.dataset.title}`);
+  segment.addEventListener('click', () => deck.slide(index));
+  return segment;
 }
 
 function bindImageViewer() {
@@ -182,6 +227,15 @@ function bindMediaDialog() {
   dialog.addEventListener('close', () => { video.pause(); video.removeAttribute('src'); video.load(); });
 }
 
+function bindExclusivePlayback() {
+  const videos = Array.from(document.querySelectorAll('video'));
+  for (const video of videos) {
+    video.addEventListener('play', () => {
+      for (const other of videos) if (other !== video) other.pause();
+    });
+  }
+}
+
 function updateSlide(current, previous) {
   previous?.querySelectorAll('video').forEach(video => video.pause());
   previous?.querySelectorAll('iframe[data-inline-src]').forEach(frame => {
@@ -191,14 +245,14 @@ function updateSlide(current, previous) {
   });
   if (previous) previous.scrollTop = 0;
   const index = slides.indexOf(current);
-  document.body.dataset.tone = current.classList.contains('dark') ? 'dark' : 'light';
-  $('current-chapter').textContent = current.dataset.chapter;
+  const chapters = collectChapters();
+  const chapterIndex = chapters.findIndex(chapter => chapter.name === current.dataset.chapter);
+  $('current-chapter').textContent = `${chapterIndex + 1}/${chapters.length} · ${current.dataset.chapter}`;
   $('slide-count').textContent = `${String(index + 1).padStart(2, '0')} / ${slides.length}`;
   $('previous-slide').disabled = index === 0;
   $('next-slide').disabled = index === slides.length - 1;
-  for (const root of [$('contents-list'), $('progress-track')]) {
-    Array.from(root.children).forEach((item, position) => item.setAttribute('aria-current', String(position === index)));
-  }
+  updateContentsSelection(index, current.dataset.chapter);
+  Array.from($('progress-track').children).forEach((item, position) => item.setAttribute('aria-current', String(position === index)));
   current.querySelectorAll('source[data-src]').forEach(source => {
     source.src = source.dataset.src; source.removeAttribute('data-src'); source.parentElement.load();
   });
@@ -207,6 +261,15 @@ function updateSlide(current, previous) {
   });
   document.title = `${current.dataset.title} · MakeraAgent`;
   document.documentElement.dataset.currentSlide = current.id;
+}
+
+function updateContentsSelection(index, chapter) {
+  $('contents-list').querySelectorAll('[data-slide]').forEach(item => {
+    item.setAttribute('aria-current', String(Number(item.dataset.slide) === index));
+  });
+  $('contents-list').querySelectorAll('.contents-chapter').forEach(group => {
+    group.open = group.dataset.chapter === chapter;
+  });
 }
 
 async function loadBenchmark() {

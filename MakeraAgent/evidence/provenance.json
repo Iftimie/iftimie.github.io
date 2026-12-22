@@ -202,15 +202,16 @@
       "file": "demos/early-setup-guide.html",
       "source": "guide.html",
       "source_sha256": "eabef5beb9520d74ad9385e0ed3e3ecfc8a6cb1d8a4dab71b56ea10fa6b271fa",
-      "sha256": "eabef5beb9520d74ad9385e0ed3e3ecfc8a6cb1d8a4dab71b56ea10fa6b271fa",
+      "sha256": "3fc72772d788a17478a42a35e8dd2299dd46e5a76482862536683440689300c9",
       "bytes": 7434910,
-      "description": "Early setup-guide experiment; original expected CAD and independent stock previews remain labeled"
+      "description": "Early setup-guide experiment; original expected CAD and independent stock previews remain labeled",
+      "presentation_adaptation": "Added a stock-only presentation embed mode with Previous/Next controls and versioned stylesheet/script. Cumulative native simulation stock and all guide steps are unchanged; standalone full-guide controls remain available."
     },
     {
       "file": "demos/stock-accuracy.html",
       "source": "overlay.html",
       "source_sha256": "4f21a06ab94e0227c38d031f81aab37af659803084ce43b9be75251daad275f2",
-      "sha256": "7977730127d4e9ad7946a68dc7920ba2710569a477e23aa8ae171f391181f962",
+      "sha256": "0c0c1b074958ca094572277f7408e88ca247f2b4885fee1a4e68a4cd89104820",
       "bytes": 10443323,
       "description": "Recorded interactive CAD/stock accuracy comparison",
       "presentation_adaptation": "Compact portfolio embed mode with versioned stylesheet; comparison payload unchanged."
@@ -235,7 +236,7 @@
       "file": "demos/m-guide-v2.html",
       "source": "guide.html",
       "source_sha256": "d654038cedbef7d6d448f6de03ae5ab53cc83b7e9f2e6e2f47d5ff934e39e3e4",
-      "sha256": "47d59bfb8269fd130f28d484678d94a976a26374ad2d1dbeb460e1b38ed0c1a2",
+      "sha256": "b013318a4a1f0f48e2bbc64c35797d2ebf8c425c7c5a4ba671ee3908dfb40139",
       "bytes": 44583938,
       "description": "Earlier M setup-guide revision",
       "presentation_adaptation": "Compact portfolio embed mode with versioned stylesheet; guide and simulation payloads unchanged. Guide labels hidden only in the embedded presentation."
@@ -386,6 +387,73 @@
       "sha256": "097ba2a41df4481c7682e35c124189f52787e53607f2bd8c4d4e62bdc2f56322",
       "description": "User-approved AI-generated conceptual illustration of an agent hammering Makera Studio\u2019s Generate toolpath button, recolored to match the presentation\u2019s cream, teal, sage and rust palette; not a Studio screenshot.",
       "generator": "Built-in image generation; palette edit of the approved 2D factory-style scene."
+    },
+    {
+      "file": "assets/video/pcb-machining.mp4",
+      "source": "WhatsApp Video 2026-12-22 at 17.03.17.mp4",
+      "source_sha256": "9949c8fc22cc9d01e8d319dab8271033893ac5f50787dc770e4e423588716ddf",
+      "sha256": "555b24039d46bfd9a9b957cbcd504696009bc30fa6e5042dfd23d6714f6c0c9d",
+      "bytes": 377116,
+      "description": "Actual PCB machining on the Z1 Pro, six-second clip",
+      "presentation_adaptation": "H.264 CRF 27, 450 x 800 portrait, AAC audio copied unchanged, variable frame timing retained, MP4 faststart."
+    },
+    {
+      "file": "assets/images/pcb-machining-poster.jpg",
+      "sha256": "280fa48cc2fdc9285d2444f59fda677c1e7647c4471da75b4bd4122b2a16c78f",
+      "description": "Frame at 0.5 seconds of the corresponding web-sized PCB clip."
+    },
+    {
+      "file": "assets/video/pcb-closeup.mp4",
+      "source": "WhatsApp Video 2026-12-22 at 17.04.17.mp4",
+      "source_sha256": "dc460726e16e8f2e2a3177e78e4892b59a5fb02b5c3105401ee1d833d6c3e87a",
+      "sha256": "4d2f47e1a40e0d0dfe4d1c55d600128ed6c370d3463e47d6b9560e02dca05a27",
+      "bytes": 1198350,
+      "description": "Actual PCB machining close-up on the Z1 Pro, fifteen-second clip",
+      "presentation_adaptation": "H.264 CRF 27, 450 x 800 portrait, AAC audio copied unchanged, variable frame timing retained, MP4 faststart."
+    },
+    {
+      "file": "assets/images/pcb-closeup-poster.jpg",
+      "sha256": "841595e059c927a5ddb85b57076981d4314c1832736500b8bc0441ff28bed43f",
+      "description": "Frame at 0.5 seconds of the corresponding web-sized PCB clip."
+    },
+    {
+      "file": "assets/images/studio-mcp-tools.png",
+      "source": "exec-b7c949df-5a17-49b4-8052-b178b9796cda.png",
+      "sha256": "3c2ba56498ff513b26759a850d629b7f0e1c553362c5e96fc35434f7870923db",
+      "bytes": 1971840,
+      "description": "AI-generated conceptual illustration of Studio instrumentation and geometry tools exposed through MCP. Not a screenshot of the implementation.",
+      "generation_tool": "built-in image_gen",
+      "prompt_summary": "Flat 2D industrial workshop in the presentation cream, teal and rust palette: inspect internals, runtime hooks, Makera Studio, MCP, inspect faces, list features, select face and move camera tools used by a hard-hat agent."
+    },
+    {
+      "file": "assets/images/agent-black-box.png",
+      "source": "exec-cef0d093-f317-43c1-86a3-9b20b5cb1751.png",
+      "sha256": "9cb9774c69969d69748a4592867acfca695afb57b057e4735e47e97ae68b9a8c",
+      "bytes": 1936137,
+      "description": "AI-generated conceptual illustration of a human debugging an opaque agent through input/output observations; not a screenshot or depiction of actual internals.",
+      "generation_tool": "built-in image_gen",
+      "prompt_summary": "Flat 2D industrial workshop, cream/teal/rust palette. Human maker investigates a closed AGENT black box with a question mark, compares CAD and prompt inputs with toolpaths, screenshots and recorded actions; test, observe, refine."
+    },
+    {
+      "file": "demos/case27-walkthrough/index.html",
+      "sha256": "10f53823d93728bf9c93fd8d763de2e800478a802d1e686e93c58b44e6f30546",
+      "bytes": 1977,
+      "description": "Case 27 S3 recorded-action walkthrough bundle. Same source run; 484 action records preserved. See demos/case27-walkthrough/bundle-provenance.json for file identities and link adaptations.",
+      "source_run": "2026-12-12T07-17-52-523Z-ec2-734fd164ecf84b6a9c141efb868eb249"
+    },
+    {
+      "file": "demos/case27-walkthrough/data.js",
+      "sha256": "529dde0cce9e33e513e2467cb97e46556a1e91205019ed0c7857ef130b423661",
+      "bytes": 4484536,
+      "description": "Case 27 S3 recorded-action walkthrough bundle. Same source run; 484 action records preserved. See demos/case27-walkthrough/bundle-provenance.json for file identities and link adaptations.",
+      "source_run": "2026-12-12T07-17-52-523Z-ec2-734fd164ecf84b6a9c141efb868eb249"
+    },
+    {
+      "file": "demos/case27-walkthrough/stock-overlay.html",
+      "sha256": "7444483f5d845dbc6e342d0a4c1ba6b796e568cb69d324acb6a88ee128534c22",
+      "bytes": 4188759,
+      "description": "Case 27 S3 recorded-action walkthrough bundle. Same source run; 484 action records preserved. See demos/case27-walkthrough/bundle-provenance.json for file identities and link adaptations.",
+      "source_run": "2026-12-12T07-17-52-523Z-ec2-734fd164ecf84b6a9c141efb868eb249"
     },
     {
       "file": "assets/images/stock-diff-preview.png",

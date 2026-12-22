@@ -1,0 +1,45 @@
+html,body.reveal-viewport,.site-header,.story-footer,.reveal,.reveal .slides>section,.reveal .slide-background{background-color:var(--paper)}
+.reveal .direct-copy .copy h2{font-size:56px;line-height:1.08}
+.chapter-title-content{height:100%;display:flex;align-items:center;justify-content:center;text-align:center}
+.reveal .chapter-divider h2{font-size:88px;line-height:1.12;max-width:1100px;text-wrap:balance}
+.reveal #a-shared-language .face-comparison img{height:350px}
+.footer-location{max-width:370px;gap:16px}
+.footer-track button[data-chapter-start=true]:not(:first-child){margin-left:9px}
+.contents-dialog nav{gap:9px}
+.contents-chapter>summary{display:flex;align-items:center;gap:10px;list-style:none;padding:11px 9px;border-bottom:1px solid var(--line);font-size:15px;font-weight:650;cursor:pointer}
+.contents-chapter>summary::-webkit-details-marker{display:none}
+.contents-chapter>summary::before{content:'›';font-size:24px;line-height:1;transition:transform .15s}
+.contents-chapter[open]>summary{color:var(--teal);background:#e8ece2}
+.contents-chapter[open]>summary::before{transform:rotate(90deg)}
+.contents-chapter>summary>span:first-of-type{flex:1}
+.chapter-range{font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
+.chapter-slides{padding:5px 0 7px 22px}
+.contents-dialog .chapter-slides button{width:100%;padding:9px 8px;font-size:14px;align-items:baseline}
+.reveal .closing.conclusion h2{font-size:64px}
+.reveal .closing.conclusion .lead{font-size:28px;line-height:1.35;margin-top:20px;max-width:1100px}
+.conclusion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.conclusion-grid>div{border-top:2px solid var(--teal);padding-top:15px}
+.reveal .conclusion-grid h3{font-size:22px;font-weight:650;color:var(--teal);margin-bottom:12px}
+.reveal .conclusion-grid p{font-size:22px;line-height:1.4}
+.reveal .closing.conclusion .closing-copy>p.conclusion-interest{font-size:22px;line-height:1.4;margin-top:25px;max-width:1100px}
+.conclusion .closing-links{margin-top:24px;gap:25px;font-size:19px}
+.conclusion .primary-action{font-size:18px;padding:12px 20px}
+.reveal .conclusion .fine{font-size:15px;margin-top:22px;max-width:1100px}
+@media(max-width:800px){
+ .reveal .chapter-divider h2{font-size:46px;line-height:1.15;overflow-wrap:break-word}
+ .reveal .direct-copy .copy h2{font-size:36px}
+ .reveal #a-shared-language .face-comparison img{height:250px}
+ .footer-location{max-width:none;gap:5px}
+ .contents-dialog{padding:20px 17px}
+ .contents-chapter>summary{font-size:13px;padding:10px 6px;gap:7px}
+ .chapter-range{font-size:10px}
+ .chapter-slides{padding-left:12px}
+ .contents-dialog .chapter-slides button{font-size:12px;gap:10px}
+ .reveal .closing.conclusion h2{font-size:40px}
+ .reveal .closing.conclusion .lead{font-size:22px}
+ .conclusion-grid{grid-template-columns:1fr;gap:21px;margin-top:25px}
+ .reveal .conclusion-grid h3{font-size:19px;margin-bottom:8px}
+ .reveal .conclusion-grid p,.reveal .closing.conclusion .closing-copy>p.conclusion-interest{font-size:18px}
+ .conclusion .closing-links{gap:20px;font-size:16px}
+ .reveal .conclusion .fine{font-size:12px}
+}

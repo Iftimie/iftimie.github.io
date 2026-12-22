@@ -13,7 +13,6 @@ async function main() {
     autoPlayMedia: false, preloadIframes: false, touch: true, help: false, scrollActivationWidth: 0,
     keyboard: {27: null}, embedded: false, hideInactiveCursor: false
   });
-  configureViewport();
   bindNavigation();
   buildContents();
   bindImageViewer();
@@ -21,6 +20,7 @@ async function main() {
   bindCutSequence();
   bindMediaDialog();
   await deck.initialize();
+  configureViewport();
   deck.on('slidechanged', event => updateSlide(event.currentSlide, event.previousSlide));
   updateSlide(deck.getCurrentSlide());
   window.addEventListener('resize', configureViewport);

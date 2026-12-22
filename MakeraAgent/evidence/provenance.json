@@ -382,6 +382,12 @@
       "generator": "Built-in image generation; final edit replaced two part thumbnails and revised the dataset and hyperparameter-search labels."
     },
     {
+      "file": "assets/images/agent-hammer-toolpaths.png",
+      "sha256": "097ba2a41df4481c7682e35c124189f52787e53607f2bd8c4d4e62bdc2f56322",
+      "description": "User-approved AI-generated conceptual illustration of an agent hammering Makera Studio\u2019s Generate toolpath button, recolored to match the presentation\u2019s cream, teal, sage and rust palette; not a Studio screenshot.",
+      "generator": "Built-in image generation; palette edit of the approved 2D factory-style scene."
+    },
+    {
       "file": "assets/images/stock-diff-preview.png",
       "sha256": "d6037b4367c1f18a3ecbbb9794ee0c62a5f6b8c9c99886129995d185a0175386",
       "description": "Static display-sampled preview of retained native diff payload: stock XY columns sampled every fourth cell, actual cutter mesh at 1 mm sample 3332, recorded removal-map points. Full linked viewer retains original captured grid.",
